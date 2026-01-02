@@ -1,0 +1,154 @@
+body {
+    width: 1440px;
+    height: 933px;
+}
+.circle {
+    width: 101.0416259765625px;
+    height: 101.15612030029297px;
+    position: absolute;
+    top: 64.75px;
+    left: 64.75px;
+}
+.clock {
+    width: 28.444076538085938px;
+    height:28.444076538085938px ;
+    position: absolute;
+    top:100.3px ;
+    left: 102.08px;
+
+}
+.first {
+    width: 653px;
+    height:460px ;
+    position: absolute;
+    top:221px ;
+    left: 64px;
+    padding-left: 24px;
+    
+}
+.first h1 {
+    width: 629px;
+    height: 240px;
+    font-size:64px ;
+    line-height: 80px;
+    font-weight: bold;
+
+}
+.first p {
+   width: 629px;
+    height: 90px;
+    font-size:24px ;
+    line-height: 30px; 
+}
+ .butt1 {
+    width:219px ;
+    height: 66px;
+    border-radius:16px ;
+    padding:24px 48px 24px 48px ;
+    background-color:black ;
+    color: white;
+    margin-right: 20px;
+
+}
+.butt2 {
+     width:254px ;
+    height: 66px;
+    border-radius:16px ;
+    padding:24px 48px 24px 48px ;
+    background-color:white ;
+    color: black;
+
+}
+.second {
+    width:632px ;
+    height:100px ;
+    position: relative;
+    top: 751px;
+    left: 64px;
+    padding: 24px;
+    border: 1px;
+    border-radius:24px ;
+    border-color: black;
+    border: solid;
+    margin-top: 3%;
+}
+.one {
+    display: inline-block;
+    margin: 5%;
+    margin-top: 2%;
+}
+
+
+.box {
+    width: 480px;
+    height: 568px;
+    position: absolute;
+    top:93px ;
+    left:809px ;
+    border: 2px;
+    border-radius: 48px;
+    border: black;
+    border-style: solid;
+    
+}
+.box1 {
+    width: 310px;
+    height: 476px;
+    position: absolute;
+    top:364.19px ;
+    left:1066.31px ;
+    border: 2px;
+    border-radius: 40px;
+    border: black;
+    border-style: solid;
+    
+
+}
+.star{
+    width:135.85281372070312px ;
+    height: 135.85281372070312px;
+    position: absolute;
+    top: 62px;
+    left:741px ;
+    
+}
+.black{
+    width:480px ;
+    height: 628px;
+    position: absolute;
+    top: 152.24px;
+    left:861.76px ;
+    border-radius:51.83px ;
+}
+.blue1 {
+    width:200px ;
+    height:50px ;
+    position: absolute;
+    top:681px ;
+    left:773px ;
+    border-radius:16px ;
+    background-color:#685FD4 ;
+    color: white;
+   
+}
+.blue1 p {
+   
+   margin-left: 14%;
+}
+.blue2 {
+    width:240px ;
+    height:50px ;
+    position: absolute;
+    top:198px ;
+    left:1124px ;
+    border-radius:16px ;
+    background-color:#685FD4 ;
+    color: white;
+    
+}
+.blue2 p {
+   margin-left: 15%;
+   
+}
+
+

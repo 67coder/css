@@ -1,0 +1,134 @@
+body{
+    width: 1440px;
+height: 1024px;
+
+}
+.first{
+    width: 637px;
+height: 414px;
+position: absolute;
+top: 114.33px;
+left: 65px;
+
+
+}
+.first h1{
+    width: 637px;
+height: 176px;
+font-family: Avenir;
+font-weight: 800;
+font-style: Heavy;
+font-size: 72px;
+leading-trim: NONE;
+line-height: 88px;
+letter-spacing: 0%;
+
+}
+.first p{
+    width: 586px;
+height: 108px;
+font-family: Avenir;
+font-weight: 400;
+font-style: Roman;
+font-size: 26px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+
+color: #252525CC;
+
+}
+.first button {
+    width: 182px;
+height: 66px;
+gap: 10px;
+angle: 0 deg;
+opacity: 1;
+padding-top: 24px;
+padding-right: 48px;
+padding-bottom: 24px;
+padding-left: 48px;
+border-radius: 36px;
+background: #252525;
+color: white;
+
+}
+.uno{
+    width: 322.6666564941406px;
+height: 384.65679931640625px;
+position: absolute;
+top: 92px;
+left: 828px;
+
+
+
+}
+.dos {
+    width: 322.6666564941406px;
+height: 384.65679931640625px;
+position: absolute;
+top: 226px;
+left: 1053px;
+
+}
+.secondout {
+    width: 1212px;
+height: 200px;
+position: absolute;
+top: 666.66px;
+left: 64px;
+border-radius: 40px;
+padding: 64px;
+padding-right: 5px;
+background: #252525;
+
+
+}
+.secondin {
+    width: 1184px;
+height: 170px;
+
+
+
+
+}
+.part {
+    display: inline-block;
+    width: 316px;
+height: 170px;
+margin-right: 6%;
+
+
+}
+.part img{
+    width: 24px;
+height: 24px;
+
+}
+.part h1{
+    width: 316px;
+height: 44px;
+font-family: Avenir;
+font-weight: 800;
+font-style: Heavy;
+font-size: 32px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+color: white;
+
+
+}
+.part p{
+    width: 316px;
+height: 66px;
+font-family: Avenir;
+font-weight: 400;
+font-style: Book;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+color: white;
+
+}

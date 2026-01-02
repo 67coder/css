@@ -1,0 +1,155 @@
+.first{
+    width: 483px;
+height: 426px;
+gap: 20px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 111px;
+left: 131px;
+
+}
+.first h1 {
+    width: 422px;
+height: 188px;
+angle: 0 deg;
+opacity: 1;
+font-family: Avenir;
+font-weight: 800;
+font-style: Heavy;
+font-size: 72px;
+leading-trim: NONE;
+line-height: 94px;
+letter-spacing: 0%;
+
+
+}
+.first p{
+    width: 483px;
+height: 132px;
+angle: 0 deg;
+opacity: 1;
+font-family: Avenir;
+font-weight: 400;
+font-style: Roman;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+
+
+}
+.first button {
+    width: 288px;
+height: 66px;
+gap: 10px;
+angle: 0 deg;
+opacity: 1;
+padding-top: 24px;
+padding-right: 48px;
+padding-bottom: 24px;
+padding-left: 48px;
+border-radius: 36px;
+background: #252525;
+color: white;
+
+}
+.second {
+    width: 483px;
+height: 237px;
+gap: 16px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 830px;
+left: 843px;
+
+}
+.second img {
+    width: 52px;
+height: 6px;
+angle: 0 deg;
+opacity: 1;
+
+}
+.second h1{
+    width: 108px;
+height: 33px;
+angle: 0 deg;
+opacity: 1;
+font-family: Avenir;
+font-weight: 500;
+font-style: Medium;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.second p{
+    width: 483px;
+height: 60px;
+angle: 0 deg;
+opacity: 1;
+font-family: Avenir;
+font-weight: 400;
+font-style: Roman;
+font-size: 22px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+color: #252525CC;
+}
+.pic{
+    width: 463px;
+height: 100px;
+gap: 21px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 990px;
+left: 843px;
+
+}
+.part{
+    width: 100px;
+height: 100px;
+angle: 0 deg;
+opacity: 1;
+display: inline-block;
+
+}
+.third {
+    width: 648px;
+height: 369px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 698px;
+left: 115px;
+border-radius: 144px;
+
+}
+.part2 {
+    width: 200px;
+height: 369px;
+angle: 0 deg;
+opacity: 1;
+margin-right: 2%;
+border-radius: 144px;
+display: inline-block;
+
+}
+.grey{
+    background-color: #F2F2F2;
+    width: 100%;
+height: 813px;
+angle: 0 deg;
+opacity: 1;
+
+}
+.cook{
+    position: absolute;
+    top:  181px;;
+    left: 843px; ;
+}

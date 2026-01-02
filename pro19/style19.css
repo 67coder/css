@@ -1,0 +1,209 @@
+.first{
+    width: 464px;
+height: 498px;
+gap: 32px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 157px;
+left: 126px;
+
+}
+.first h1{
+    width: 464px;
+height: 240px;
+angle: 0 deg;
+opacity: 1;
+font-family: Playfair Display;
+font-weight: 700;
+font-style: Bold;
+font-size: 64px;
+leading-trim: NONE;
+line-height: 80px;
+letter-spacing: 0%;
+
+
+}
+.first p{
+    width: 412px;
+height: 128px;
+angle: 0 deg;
+opacity: 1;
+font-family: Playfair Display;
+font-weight: 400;
+font-style: Regular;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+color: #363031;
+
+}
+.first button{
+    width: 179px;
+height: 66px;
+gap: 10px;
+angle: 0 deg;
+opacity: 1;
+padding-top: 24px;
+padding-right: 48px;
+padding-bottom: 24px;
+padding-left: 48px;
+border-radius: 36px;
+background: #A36A4F;
+color: white;
+}
+.pic1 {
+    width: 440px;
+height: 440px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 64px;
+left: 730px;
+
+}
+.pic2{
+    width: 312px;
+height: 312px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 344.48px;
+left: 1010.48px;
+
+}
+.secondout{
+    width: 748px;
+height: 168px;
+gap: 8px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 740px;
+left: 281px;
+padding-top: 24px;
+padding-right: 96px;
+padding-bottom: 24px;
+padding-left: 96px;
+border-radius: 80px;
+background: #ECDAC4;
+
+
+}
+.secondin{
+    width: 686px;
+height: 140px;
+gap: 88px;
+angle: 0 deg;
+opacity: 1;
+margin-left: 50px;
+
+}
+.part{
+    width: 170px;
+height: 140px;
+gap: 4px;
+angle: 0 deg;
+opacity: 1;
+display: inline-block;
+margin-right: 55px;
+
+
+}
+ 
+.part h1{
+    width: 74px;
+height: 48px;
+angle: 0 deg;
+opacity: 1;
+font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 32px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+color: #363031;
+
+}
+.part p{
+    width: 170px;
+height: 48px;
+angle: 0 deg;
+opacity: 1;
+font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: #363031;
+margin-left: -39px;
+
+}
+.part img{
+    width: 36px;
+height: 36px;
+angle: 0 deg;
+opacity: 1;
+
+
+}
+.thirdout{
+    width: 100%;
+height: 60%;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 860px;
+background: #363032;
+
+}
+.thirdin{
+   width: 1314px;
+height: 286px;
+gap: 96px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 988px;
+left: 120px;
+
+
+
+}
+.part2{
+    width: 186px;
+height: 286px;
+gap: 16px;
+angle: 0 deg;
+opacity: 1;
+display: inline-block;
+margin-right: 71px;
+
+}
+.part2 p{
+    width: 168px;
+height: 24px;
+angle: 0 deg;
+opacity: 1;
+font-family: Poppins;
+font-weight: 300;
+font-style: Light;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+color: white;
+}
+.part2 img{
+    width: 186px;
+height: 246px;
+angle: 0 deg;
+opacity: 1;
+border-radius: 16px;
+
+}

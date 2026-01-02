@@ -1,0 +1,157 @@
+body{
+background-color: #F2F2F2;
+}
+.first {
+    width: 695px;
+height: 297px;
+gap: 24px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 64px;
+left: 438px;
+
+
+
+}
+.first h1{
+    width: 695px;
+height: 84px;
+angle: 0 deg;
+opacity: 1;
+font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 56px;
+leading-trim: NONE;
+line-height: 84px;
+letter-spacing: 0%;
+
+
+}
+.first p{
+    width: 689px;
+height: 99px;
+angle: 0 deg;
+opacity: 1;
+font-family: Avenir;
+font-weight: 400;
+font-style: Roman;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: #252525CC;
+margin-left: -30px;
+
+}
+.first button {
+    width: 182;
+height: 66;
+gap: 10px;
+angle: 0 deg;
+opacity: 1;
+padding-top: 24px;
+padding-right: 48px;
+padding-bottom: 24px;
+padding-left: 48px;
+border-radius: 36px;
+background: #252525;
+color: white;
+margin-left: 230px;
+}
+.pic{
+    width: 1312px;
+height: 526px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 574px;
+left: 114px;
+border-radius: 24px;
+
+}
+.second{
+    width: 1038px;
+height: 131px;
+gap: 72px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 457px;
+left: 196px;
+padding-top: 40px;
+padding-right: 64px;
+padding-bottom: 40px;
+padding-left: 64px;
+border-radius: 48px;
+background-color: white;
+
+
+}
+.part {
+    width: 176px;
+height: 111px;
+gap: 12px;
+angle: 0 deg;
+opacity: 1;
+display: inline-block;
+margin-right: 75px;
+}
+.part h1{
+    width: 71px;
+height: 33px;
+angle: 0 deg;
+opacity: 1;
+font-family: Avenir;
+font-weight: 800;
+font-style: Heavy;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.part p{
+    width: 176px;
+height: 50px;
+angle: 0 deg;
+opacity: 1;
+font-family: Avenir;
+font-weight: 400;
+font-style: Roman;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+color: #252525B2;
+}
+.part img {
+    width: 66px;
+height: 4px;
+angle: 0 deg;
+opacity: 1;
+
+}
+.all {
+    width: 1313px;
+height: 344px;
+gap: 40px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 1140px;
+left: 119px;
+
+}
+.uno {
+    width: 411px;
+height: 344px;
+angle: 0 deg;
+opacity: 1;
+border-radius: 32px;
+display: inline-block;
+margin-right: 22px;
+
+}

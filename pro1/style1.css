@@ -1,0 +1,55 @@
+
+.card {
+  width: 610px; ;
+  height: 301px;  
+  position: absolute ;
+  right: 30%;
+  top: 5%;
+  text-align: center;
+  
+  
+    
+
+
+}
+.card h1{
+  width: 610px;
+   height: 145px;
+   margin-top: 1%;
+   margin-bottom: -10%;
+   font-size: 40px;
+   
+}
+.card p{
+  color: #252525CC;
+   width: 607px;
+   height: 54px;
+   text-align: center;
+   
+}
+ .card button{
+  background-color: black;
+  color: white;
+  border-radius: 16px;
+   width: 140px;
+   height: 44px;
+   margin-bottom: 20%;
+
+}
+.pic {
+  display: inline-block;
+  text-align: center;
+  width: 100%;
+  position: absolute;
+  top: 40%;
+  
+ 
+
+}
+.pic img {
+ width: 230px;
+   height: 200px; 
+   border-radius: 16px;
+   margin-right: 1%;
+   margin-bottom: 1%;
+}

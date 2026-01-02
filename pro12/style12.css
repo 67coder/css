@@ -1,0 +1,184 @@
+body{
+    width: 1440px;
+height: 1024px;
+angle: 0 deg;
+opacity: 1;
+
+}
+.first{
+    width: 637px;
+height: 477px;
+gap: 24px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 64px;
+left: 64px;
+margin-top: -5%;
+
+}
+.first h1{
+    width: 637px;
+height: 264px;
+angle: 0 deg;
+opacity: 1;
+font-family: Avenir;
+font-weight: 800;
+font-style: Heavy;
+font-size: 72px;
+leading-trim: NONE;
+line-height: 88px;
+letter-spacing: 0%;
+
+
+}
+.first p{
+    width: 519px;
+height: 99px;
+angle: 0 deg;
+opacity: 1;
+font-family: Avenir;
+font-weight: 400;
+font-style: Roman;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+color: #252525CC;
+
+}
+.first button{
+    width: 182px;
+height: 66px;
+gap: 10px;
+angle: 0 deg;
+opacity: 1;
+padding-top: 24px;
+padding-right: 48px;
+padding-bottom: 24px;
+padding-left: 48px;
+border-radius: 36px;
+background: #252525;
+color: white;
+
+}
+.second{
+    width: 668px;
+height: 122px;
+gap: 24px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 838px;
+left: 708px;
+padding-top: 16px;
+padding-right: 24px;
+padding-bottom: 16px;
+padding-left: 24px;
+
+}
+.second img {
+    width: 80px;
+height: 80px;
+angle: 0 deg;
+opacity: 1;
+display: inline-block;
+margin-right: 5%;
+
+
+}
+.second p{
+    width: 516px;
+height: 90px;
+angle: 0 deg;
+opacity: 1;
+display: inline-block;
+
+font-family: Avenir;
+font-weight: 400;
+font-style: Roman;
+font-size: 22px;
+leading-trim: NONE;
+line-height: 115%;
+letter-spacing: 0%;
+color: #252525CC;
+}
+.shape1 {
+    width: 316px;
+height: 436px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 524px;
+left: 383px;
+border-radius: 24px;
+
+}
+.shape2 {
+    width: 316px;
+height: 436px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 282px;
+left: 723px;
+border-radius: 24px;
+
+}
+.shape3{
+    width: 316px;
+height: 436px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 67px;
+left: 1063px;
+border-radius: 24px;
+
+}
+.shape4{
+    width: 133px;
+height: 283.8823547363281px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 674px;
+left: 142px;
+border-width: 3.35px;
+
+
+}
+.shape5{
+    width: 257px;
+height: 257px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 541px;
+left: 1095px;
+border-width: 3px;
+
+}
+.shape6{
+    width: 248px;
+height: 248px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 388px;
+left: 596px;
+border-width: 4px;
+
+
+}
+.shape7{
+    width: 355px;
+height: 126px;
+gap: 36px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 91px;
+left: 498px;
+
+}

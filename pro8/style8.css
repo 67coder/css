@@ -1,0 +1,59 @@
+body {
+    width:1440px ;
+    height: 926px;
+    background-color: #9C2004 ;
+}
+.first {
+    width: 656px;
+    height:656px ;
+    position: absolute;
+    top: 88px;
+    left:64px ;
+}
+.second {
+    width: 224px;
+    height:224px ;
+    position: absolute;
+    top: 64px;
+    left:64px ;
+}
+.third {
+    width: 618.3333129882812px;
+    height:795.5px ;
+    position: absolute;
+    top: 130px;
+    left:64px ; 
+}
+.text{
+     width: 487.3333129882812px;
+    height:795.674px ;
+    position: absolute;
+    top: 134px;
+    left:889px ; 
+}
+.text h1{
+    width:487px ;
+    height:416px ;
+    font-size:88px ;
+    line-height:104px ;
+    font-weight: bold;
+    color: white;
+}
+.text p{
+    width:487px ;
+    height:96px ;
+    font-size:24px ;
+    line-height:32px ;
+    color: white;
+    font-weight: lighter;
+
+}
+.text button {
+    width: 231px;
+    height: 82px;
+    background-color:#E5B94B ;
+    color: black;
+    border-radius: 36px;
+    font-size: 32px;
+    
+}

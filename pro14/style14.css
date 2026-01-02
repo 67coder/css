@@ -1,0 +1,213 @@
+body{
+    width: 1440px;
+height: 1024px;
+angle: 0 deg;
+opacity: 1;
+
+}
+.first {
+    width: 568px;
+height: 418px;
+gap: 32px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 248px;
+left: 64px;
+
+}
+.first h1 {
+    width: 568px;
+height: 168px;
+angle: 0 deg;
+opacity: 1;
+font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 64px;
+leading-trim: NONE;
+line-height: 84px;
+letter-spacing: 0%;
+
+}
+.first p{
+    width: 567px;
+height: 108px;
+angle: 0 deg;
+opacity: 1;
+font-family: Poppins;
+font-weight: 300;
+font-style: Light;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+
+
+}
+.first button{
+    width: 245px;
+height: 58px;
+gap: 10px;
+angle: 0 deg;
+opacity: 1;
+padding-top: 25px;
+padding-right: 40px;
+padding-bottom: 30px;
+padding-left: 40px;
+border-radius: 36px;
+background: #FFDE81;
+color: black;
+}
+.second{
+    width: 450px;
+height: 148px;
+gap: 64px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 792px;
+left: 64px;
+padding-top: 24px;
+padding-right: 96px;
+padding-bottom: 24px;
+padding-left: 96px;
+border-radius: 24px;
+background-color: #49342F;
+
+}
+.part{
+    width: 110px;
+height: 120px;
+gap: 16px;
+angle: 0 deg;
+opacity: 1;
+display: inline-block;
+margin-right: 35px;
+
+
+}
+.part h1{
+    width: 38px;
+height: 36px;
+angle: 0 deg;
+opacity: 1;
+font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+color: white;
+margin-bottom: -5%;
+
+}
+.part p{
+    width: 110px;
+height: 48px;
+angle: 0 deg;
+opacity: 1;
+font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+color: white;
+
+}
+.part img {
+    width: 38px;
+height: 4px;
+angle: 0 deg;
+opacity: 1;
+
+}
+.shape1 {
+    width: 194px;
+height: 194px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 745px;
+left: 1188px;
+border-radius: 4px;
+
+}
+.shape2{
+    width: 473.34315392667054px;
+height: 552.9636397268325px;
+angle: 155 deg;
+opacity: 1;
+position: absolute;
+top: 223.82px;
+left: 832.65px;
+background: #2A211C;
+
+ transform: rotate(30deg);
+
+   
+}
+.shape3{
+    width: 150.99999639781987px;
+height: 172.317638101191px;
+angle: 155 deg;
+opacity: 1;
+position: absolute;
+top: 321.16px;
+left: 1203.66px;
+
+}
+.shape4{
+    width: 477px;
+height: 572px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 172px;
+left: 717px;
+
+}
+.shape5{
+    width: 151px;
+height: 172.31764221191406px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 180px;
+left: 1043px;
+
+}
+.shape6{
+    width: 272.3545227050781px;
+height: 239px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 372px;
+left: 835px;
+
+}
+.shape7{
+    width: 472px;
+height: 503.4666748046875px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 409px;
+left: 681px;
+transform: translate(10px, 40px);
+
+}
+.shape8{
+    width: 193.99999794265565px;
+height: 193.99999794265565px;
+angle: 20 deg;
+opacity: 1;
+position: absolute;
+top: 60.67px;
+left: 603.67px;
+
+}

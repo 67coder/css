@@ -1,0 +1,179 @@
+.first{
+    width: 356px;
+height: 482px;
+gap: 32px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 38px;
+left: 64px;
+
+}
+.first h1{
+    width: 280px;
+height: 240px;
+angle: 0 deg;
+opacity: 1;
+font-family: Times;
+font-weight: 400;
+font-style: Regular;
+font-size: 64px;
+leading-trim: NONE;
+line-height: 80px;
+letter-spacing: 0%;
+
+
+}
+.first p{
+    width: 356px;
+height: 112px;
+angle: 0 deg;
+opacity: 1;
+font-family: Times;
+font-weight: 400;
+font-style: Regular;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+color:  #252525;
+
+}
+.first button{
+    width: 177px;
+height: 66px;
+gap: 10px;
+angle: 0 deg;
+opacity: 1;
+padding-top: 24px;
+padding-right: 32px;
+padding-bottom: 24px;
+padding-left: 32px;
+border-radius: 36px;
+background: #457D61;
+color: white;
+}
+.second{
+    width: 280px;
+height: 432px;
+gap: 40px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 528px;
+left: 1028px;
+
+}
+.second p{
+    width: 280px;
+height: 140px;
+angle: 0 deg;
+opacity: 1;
+font-family: Times;
+font-weight: 400;
+font-style: Regular;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+color: #252525;
+}
+.second h1{
+    width: 232px;
+height: 252px;
+angle: 0 deg;
+opacity: 1;
+font-family: Times;
+font-weight: 400;
+font-style: Regular;
+font-size: 64px;
+leading-trim: NONE;
+line-height: 84px;
+letter-spacing: 0%;
+color: #252525;
+}
+.shape1{
+    width: 176px;
+height: 298px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 661.6px;
+left: 64px;
+border-radius: 119.36px;
+
+}
+.shape2{
+    width: 176px;
+height: 298px;
+angle: 0 deg;
+position: absolute;
+opacity: 1;
+top: 595.39px;
+left: 261.69px;
+border-radius: 111.9px;
+
+}
+.shape3{
+    width: 374px;
+height: 640px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 249px;
+left: 533px;
+border-radius: 272px;
+
+}
+.shape4{
+    width: 184px;
+height: 316px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 66px;
+left: 984px;
+border-radius: 120px;
+
+}
+.shape5{
+    width: 184px;
+height: 316px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 171px;
+left: 1192px;
+border-radius: 128px;
+
+}
+.shape6{
+    width: 80px;
+height: 80px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 163px;
+left: 396px;
+
+}
+.shape7{
+    width: 415.4829406738281px;
+height: 139.2981719970703px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 180px;
+left: 512px;
+
+}
+.shape8{
+    width: 80px;
+height: 80px;
+angle: 0 deg;
+opacity: 1;
+position: absolute;
+top: 423px;
+left: 1028px;
+
+}

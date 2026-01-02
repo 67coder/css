@@ -1,0 +1,123 @@
+body{
+    width: 1440px;
+    height: 1272px;
+}
+.index {
+    width: 444px;
+    height: 473px;
+    margin-top:137px ;
+    margin-left: 64px;
+   
+}
+.index h1 {
+    width: 444px;
+    height:231px ;
+    font-size: 56px;
+    line-height: 80px;
+}
+.index p{
+    width:386px ;
+    height: 144;
+    font-size:26px ;
+    color: #252525CC;
+    line-height: 100%;
+    
+}
+.index button {
+    width:157px ;
+    height:50px ;
+    border-radius:16px ;
+    background-color:#252525 ;
+    color:white ;
+    margin: 16px 32px 16px -2px;
+
+}
+.pic1  img {
+    position: absolute;
+    width: 408px;
+    height: 480px;
+    border-radius: 16px;
+     top:65px ;
+    left:525px ;
+}
+.pic2  img{
+    position: absolute;
+    width: 408px;
+    height: 480px;
+    border-radius: 16px;
+    top: 217px;
+    left: 968px;
+}
+.all {
+    display: inline-block;
+}
+
+.second{
+    display: inline-block;
+    width:1316px ;
+    height:440px ;
+    position: absolute;
+    top: 769px;
+    left:64px ;
+    width: 100%;
+    margin: auto;
+    
+}
+ .pic3 {
+    width: 412px;
+    height: 438.159423828125px;
+     display: inline-block;
+     margin-right: 2.5%;
+}
+.pic3 h1 {
+    width: 368px;
+    height:55px ;
+    color: #25252540;
+    font-size: 40px;
+    line-height:300% ;
+}
+.pic3 img {
+    width: 412px;
+    height:379.159423828125px ;
+    border-radius: 16px;
+
+}
+.pic4 {
+    width: 412px;
+    height: 438.159423828125px;
+     display: inline-block;
+     margin-right: 1%;
+}
+.pic4 h1 {
+    width: 368px;
+    height:55px ;
+    color: #25252540;
+    font-size: 40px;
+    line-height:300% ;
+}
+.pic4 img {
+    width: 412px;
+    height:379.159423828125px ;
+    border-radius: 16px;
+
+}
+.pic5 {
+    width: 412px;
+    height: 438.159423828125px;
+     display: inline-block;
+     margin-left: 3%;
+}
+.pic5 h1 {
+    width: 368px;
+    height:55px ;
+    color: #25252540;
+    font-size: 40px;
+    line-height:300% ;
+}
+.pic5 img {
+    width: 412px;
+    height:379.159423828125px ;
+    border-radius: 16px;
+    
+
+}
